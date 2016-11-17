@@ -1,0 +1,8 @@
+* Compatibility
+** Working versions of AcqKnowledge
+Tested with =acq= files created by these versions of AcqKnowledge.
+
+| AcqKnowledge Version | Works? | Bioread pull date / version |
+|----------------------+--------+-----------------------------|
+|                4.0.0 | Yes    |                  2016-09-30 |
+|                5.0.0 | Yes    |                  2016-09-30 |
